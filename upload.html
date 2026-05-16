@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload Notes - Education Platform</title>
+    <link rel="stylesheet" href="css/upload.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">Education Platform</h2>
+        <ul class="nav-links">
+            <li onclick="navigate('dashboard.html')">Home</li>
+            <li class="active">Upload Notes</li>
+            <li onclick="navigate('view-notes.html')">View Notes</li>
+            <li onclick="navigate('forum.html')">Discussion Forum</li>
+            <li onclick="navigate('settings.html')">Settings</li>
+            <li onclick="logout()">Logout</li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <h1>Upload Notes</h1>
+
+        <div class="upload-card">
+            <form id="uploadForm">
+
+                <label>Title</label>
+                <input type="text" id="title" required>
+
+                <label>Description</label>
+                <textarea id="description" rows="4" required></textarea>
+
+                <label>Subject</label>
+                <select id="subject" required>
+                    <option value="">Select Subject</option>
+                    <option>Computer Science</option>
+                    <option>Mathematics</option>
+                    <option>Physics</option>
+                    <option>AI & ML</option>
+                </select>
+
+                <label>Upload File (PDF/DOC)</label>
+                <input type="file" id="file" accept=".pdf,.doc,.docx" required>
+
+                <button type="submit" class="primary-btn">
+                    Upload Note
+                </button>
+
+            </form>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/upload.js"></script>
+</body>
+</html>

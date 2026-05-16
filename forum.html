@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discussion Forum - Education Platform</title>
+    <link rel="stylesheet" href="css/forum.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">Education Platform</h2>
+        <ul class="nav-links">
+            <li onclick="navigate('dashboard.html')">Home</li>
+            <li onclick="navigate('upload.html')">Upload Notes</li>
+            <li onclick="navigate('view-notes.html')">View Notes</li>
+            <li class="active">Discussion Forum</li>
+            <li onclick="navigate('settings.html')">Settings</li>
+            <li onclick="logout()">Logout</li>
+        </ul>
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+        <h1>Discussion Forum</h1>
+
+        <!-- Global Discussion -->
+        <div class="global-section">
+            <h2>Ask a Question</h2>
+            <input id="globalQuestionInput" placeholder="Post your question..." />
+            <button onclick="postGlobalQuestion()">Post</button>
+
+            <div id="globalQuestionsContainer"></div>
+        </div>
+
+        <hr>
+
+        <!-- File Discussions -->
+        <h2>File Discussions</h2>
+        <div id="fileDiscussionsContainer"></div>
+
+        
+
+    </main>
+
+</div>
+
+<script src="js/forum.js"></script>
+</body>
+</html>

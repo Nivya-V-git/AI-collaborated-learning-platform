@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #ffffff);
+}
+
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background: #f8faff;
+    padding: 30px;
+    border-right: 1px solid #e2e8f0;
+}
+
+.logo {
+    font-weight: 700;
+    color: #2563eb;
+    margin-bottom: 40px;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-links li {
+    padding: 14px 0;
+    cursor: pointer;
+    color: #475569;
+}
+
+.nav-links li.active,
+.nav-links li:hover {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.main-content {
+    flex: 1;
+    padding: 50px 60px;
+}
+
+.upload-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    width: 500px;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.08);
+}
+
+.upload-card label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.upload-card input,
+.upload-card textarea,
+.upload-card select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+.primary-btn {
+    margin-top: 20px;
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

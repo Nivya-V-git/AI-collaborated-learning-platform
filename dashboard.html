@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Education Platform</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">Education Platform</h2>
+
+        <ul class="nav-links">
+            <li class="active" onclick="navigate('dashboard.html')">Home</li>
+            <li onclick="navigate('upload.html')">Upload Notes</li>
+            <li onclick="navigate('view-notes.html')">View Notes</li>
+            <li onclick="navigate('forum.html')">Discussion Forum</li>
+
+            <!-- ✅ SETTINGS BUTTON -->
+            <li id="settingsBtn">Settings</li>
+
+            <li onclick="navigate('activity.html')">Activity</li>
+            <li id="logoutBtn">Logout</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <div class="topbar">
+            <input type="text" placeholder="Search notes...">
+            <select>
+                <option>Filter</option>
+                <option>Top Rated</option>
+                <option>Recent</option>
+            </select>
+        </div>
+
+        <section class="welcome-section">
+            <h1 id="welcomeUser"></h1>
+            <p class="quote">
+                "Empowering your learning journey with AI-powered tools."
+            </p>
+        </section>
+
+        <section class="notes-section">
+            <h2>Recently Uploaded Notes</h2>
+            <div class="notes-grid" id="dashboardNotes"></div>
+        </section>
+
+    </main>
+</div>
+
+<!-- AI BUTTON -->
+<div class="ai-assistant" id="aiAssistant">🤖</div>
+
+<!-- AI PANEL -->
+<div class="ai-chat-panel" id="aiPanel">
+    <div class="ai-header">
+        <span>AI Assistant</span>
+        <button id="closeAi" class="close-btn">✖</button>
+    </div>
+    <div class="ai-body">
+        <p>Hello 👋 How can I assist you today?</p>
+    </div>
+    <div class="ai-input">
+        <input type="text" placeholder="Ask something...">
+        <button>Send</button>
+    </div>
+</div>
+
+<!-- ✅ SETTINGS SIDE PANEL -->
+<div id="settingsPanel" class="settings-panel">
+
+    <div class="settings-header">
+        <h2>Settings</h2>
+        <button id="closeSettingsBtn" class="settings-close-btn">✖</button>
+    </div>
+
+    <div class="settings-section">
+        <h3>Profile</h3>
+        <p><strong>Name:</strong> <span id="profileName"></span></p>
+    </div>
+
+    <div class="settings-section">
+        <h3>Account</h3>
+        <ul>
+            <li>Request Account Info</li>
+            <li>Delete Account</li>
+            <li>Change Password</li>
+        </ul>
+    </div>
+
+    <div class="settings-section">
+        <h3>Privacy</h3>
+        <ul>
+            <li>Blocked Users</li>
+            <li>Report Complaint</li>
+        </ul>
+    </div>
+
+    <div class="settings-section">
+        <h3>Help & Feedback</h3>
+        <ul>
+            <li>Help Center</li>
+            <li>Contact Us</li>
+            <li>Send Feedback</li>
+            <li>Terms & Privacy Policy</li>
+        </ul>
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

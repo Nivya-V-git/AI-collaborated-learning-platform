@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Notes - Education Platform</title>
+    <link rel="stylesheet" href="css/view-notes.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">Education Platform</h2>
+        <ul class="nav-links">
+            <li onclick="navigate('dashboard.html')">Home</li>
+            <li onclick="navigate('upload.html')">Upload Notes</li>
+            <li class="active">View Notes</li>
+            <li onclick="navigate('forum.html')">Discussion Forum</li>
+            <li onclick="navigate('settings.html')">Settings</li>
+            <li onclick="logout()">Logout</li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <h1>All Uploaded Notes</h1>
+
+        <div class="notes-grid" id="notesGrid">
+            <!-- Notes will render here -->
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/view-notes.js"></script>
+</body>
+</html>
